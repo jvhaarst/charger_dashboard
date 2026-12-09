@@ -2,7 +2,7 @@
 #
 # Stock multi-arch Python image, so this builds for arm64 (the Raspberry Pi k3s
 # nodes) as well as amd64. uv installs dependencies from the lockfile.
-FROM python:3.15-slim@sha256:08a4c22c92b79ec821a7ad49768480039ee5b7accac3955228e75366e30abc8e
+FROM python:3.15-slim@sha256:61aca6f3a67d6b3f77996c9fc0e370163fa6402857657f6de7f014ec681a66e9
 
 COPY --from=ghcr.io/astral-sh/uv:latest@sha256:b22461f453ec935bce4a4c3f81f6a0b108868936a28d19ba268187a561bb27af /uv /uvx /bin/
 
